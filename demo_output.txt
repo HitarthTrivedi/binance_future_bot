@@ -1,0 +1,41 @@
+=== Order Request Summary ===
+Symbol: BTCUSDT
+Side: BUY
+Type: MARKET
+Quantity: 0.001
+============================
+
+=== Order Response ===
+Order ID: 12345678
+Symbol: BTCUSDT
+Status: FILLED
+Executed Qty: 0.001
+Avg Price: 60000.00
+Side: BUY
+Type: MARKET
+Time: 1650297600000
+=====================
+
+✅ Order filled successfully!
+
+
+=== Order Request Summary ===
+Symbol: ETHUSDT
+Side: SELL
+Type: LIMIT
+Quantity: 0.01
+Price: 3000.00
+============================
+
+=== Order Response ===
+Order ID: 12345679
+Symbol: ETHUSDT
+Status: NEW
+Executed Qty: 0.000
+Avg Price: 0.00
+Side: SELL
+Type: LIMIT
+Time: 1650297601000
+=====================
+
+⏳ Order placed and is active.
